@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stefan Sulzberger — Kunst, die bewegt.</title>
+  <meta name="description" content="Stefan Sulzberger, Schweizer Künstler. Großformatige abstrakte Malerei und Skulptur." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-home">
+
+  <!-- Navigation -->
+  <nav class="site-nav" id="siteNav">
+    <a href="index.html" class="nav-logo">Startseite</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="ueber-mich.html">Über mich</a></li>
+      <li><a href="galerie.html">Galerie</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="hero-label">Schaffhausen, Schweiz</p>
+      <h1 class="hero-name">Stefan<br>Sulzberger</h1>
+      <p class="hero-subtitle">Kunst, die bewegt.</p>
+      <div class="hero-divider"></div>
+      <p class="hero-intro">
+        Stefan Sulzberger, geboren 1969 in Schaffhausen, entwickelt eine eigenwillige
+        Bildsprache zwischen Malerei und Installation. Er arbeitet mit Schuhcreme
+        und Acrylfarbe auf Plexiglas und Transparentfolie — ein Verfahren, das
+        klassische Tafelbilder ebenso ermöglicht wie großformatige Rauminstallationen.
+        Sulzberger lebt und arbeitet in Schaffhausen.
+      </p>
+    </div>
+  </section>
+
+  <!-- Featured Works -->
+  <section class="section" style="padding-top: 0;">
+    <div class="section-header">
+      <h2 class="section-title">Ausgewählte Werke</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="works-grid">
+
+      <div class="work-card">
+        <div class="work-card-image">
+          <img src="https://picsum.photos/seed/sulz1/800/1000" alt="Ohne Titel" loading="lazy" />
+          <div class="work-card-overlay">
+            <span class="work-card-overlay-text">Ansehen</span>
+          </div>
+        </div>
+        <div class="work-card-meta">
+          <p class="work-card-title">Ohne Titel</p>
+          <p class="work-card-info">2006 &nbsp;·&nbsp; Acryl auf Plexiglas &nbsp;·&nbsp; 65 × 70 cm</p>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <div class="work-card-image">
+          <img src="https://picsum.photos/seed/sulz2/800/1000" alt="Drop" loading="lazy" />
+          <div class="work-card-overlay">
+            <span class="work-card-overlay-text">Ansehen</span>
+          </div>
+        </div>
+        <div class="work-card-meta">
+          <p class="work-card-title">Drop</p>
+          <p class="work-card-info">2015 &nbsp;·&nbsp; Acryl und Lack auf Leinwand &nbsp;·&nbsp; 10 × 12 cm</p>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <div class="work-card-image">
+          <img src="https://picsum.photos/seed/sulz3/800/1000" alt="Rauminstallation (Rotduktus)" loading="lazy" />
+          <div class="work-card-overlay">
+            <span class="work-card-overlay-text">Ansehen</span>
+          </div>
+        </div>
+        <div class="work-card-meta">
+          <p class="work-card-title">Rauminstallation (Rotduktus)</p>
+          <p class="work-card-info">2008 &nbsp;·&nbsp; Acryl auf Baufolie &nbsp;·&nbsp; variabel</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section-cta">
+      <a href="galerie.html" class="link-arrow">Alle Werke ansehen</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <span class="footer-name">Stefan Sulzberger</span>
+    <span class="footer-copy">&copy; 2026</span>
+  </footer>
+
+  <script>
+    const nav     = document.getElementById('siteNav');
+    const toggle  = document.getElementById('navToggle');
+    const links   = document.getElementById('navLinks');
+    const heroInner = document.querySelector('.hero-inner');
+
+    let ticking = false;
+
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+
+      if (!ticking) {
+        requestAnimationFrame(() => {
+          const y = window.scrollY;
+          heroInner.style.transform = `translateX(${y * 0.225}px)`;
+          heroInner.style.opacity   = Math.max(0, 1 - y / (window.innerHeight * 0.5));
+          ticking = false;
+        });
+        ticking = true;
+      }
+    });
+
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('open');
+    });
+
+    links.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => links.classList.remove('open'));
+    });
+  </script>
+</body>
+</html>

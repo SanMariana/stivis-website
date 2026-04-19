@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontakt — Stefan Sulzberger</title>
+  <meta name="description" content="Kontakt zu Stefan Sulzberger — Anfragen zu Werken, Ausstellungen und Zusammenarbeit." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="site-nav scrolled" id="siteNav">
+    <a href="index.html" class="nav-logo">Startseite</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="ueber-mich.html">Über mich</a></li>
+      <li><a href="galerie.html">Galerie</a></li>
+      <li><a href="kontakt.html" class="active">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <!-- Contact Hero -->
+  <header class="contact-hero">
+    <h1 class="contact-hero-title">Kontakt</h1>
+  </header>
+
+  <!-- Contact Layout -->
+  <main class="contact-layout">
+
+    <!-- Info Column -->
+    <div class="contact-info">
+      <h2 class="contact-info-title">Stefan Sulzberger</h2>
+
+      <div class="contact-info-block">
+        <p class="contact-info-label">Atelier</p>
+        <p class="contact-info-value">
+          Atelier Schaffhausen<br>
+          8200 Schaffhausen<br>
+          Schweiz
+        </p>
+      </div>
+
+      <div class="contact-info-block">
+        <p class="contact-info-label">E-Mail</p>
+        <p class="contact-info-value">
+          <a href="mailto:atelier@stefansulzberger.ch">atelier@stefansulzberger.ch</a>
+        </p>
+      </div>
+
+      <div class="contact-info-block">
+        <p class="contact-info-label">Telefon</p>
+        <p class="contact-info-value">
+          <a href="tel:+41441234567">+41 44 123 45 67</a>
+        </p>
+      </div>
+
+      <div class="contact-info-block">
+        <p class="contact-info-label">Atelierbesuche</p>
+        <p class="contact-info-value">
+          Nach Vereinbarung.<br>
+          Bitte vorab per E-Mail anfragen.
+        </p>
+      </div>
+
+      <div class="contact-info-block">
+        <p class="contact-info-label">Vertretung</p>
+        <p class="contact-info-value">
+          Galerie Weiss, Zürich<br>
+          <a href="#">galerie-weiss.ch</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Form Column -->
+    <div class="contact-form-wrap">
+      <h2 class="contact-form-title">Nachricht senden</h2>
+
+      <form
+        action="https://formspree.io/f/XXXXXXXX"
+        method="POST"
+        novalidate
+      >
+        <div class="form-field">
+          <label class="form-label" for="name">Name</label>
+          <input
+            class="form-input"
+            type="text"
+            id="name"
+            name="name"
+            autocomplete="name"
+            required
+          />
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="email">E-Mail</label>
+          <input
+            class="form-input"
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            required
+          />
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="subject">Betreff</label>
+          <input
+            class="form-input"
+            type="text"
+            id="subject"
+            name="subject"
+          />
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="message">Nachricht</label>
+          <textarea
+            class="form-textarea"
+            id="message"
+            name="message"
+            rows="6"
+            required
+          ></textarea>
+        </div>
+
+        <button class="form-submit" type="submit">Absenden</button>
+      </form>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <span class="footer-name">Stefan Sulzberger</span>
+    <span class="footer-copy">&copy; 2026</span>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('navToggle');
+    const links = document.getElementById('navLinks');
+
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('open');
+    });
+
+    links.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => links.classList.remove('open'));
+    });
+  </script>
+</body>
+</html>

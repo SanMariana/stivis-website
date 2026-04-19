@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galerie — Stefan Sulzberger</title>
+  <meta name="description" content="Werke von Stefan Sulzberger — großformatige abstrakte Malerei und Skulptur." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="site-nav scrolled" id="siteNav">
+    <a href="index.html" class="nav-logo">Startseite</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="ueber-mich.html">Über mich</a></li>
+      <li><a href="galerie.html" class="active">Galerie</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <!-- Gallery Hero -->
+  <header class="gallery-hero">
+    <h1 class="gallery-hero-title">Galerie</h1>
+    <p class="gallery-hero-sub">Malerei &nbsp;&middot;&nbsp; Skulptur &nbsp;&middot;&nbsp; 2020–2024</p>
+  </header>
+
+  <!-- Gallery Grid -->
+  <main style="padding: 0;">
+    <div class="gallery-grid">
+
+      <!-- Work 1 -->
+      <article class="gallery-item">
+        <div class="gallery-item-image">
+          <img src="https://picsum.photos/seed/sg101/800/960" alt="Ohne Titel" loading="lazy" />
+        </div>
+        <div class="gallery-item-details">
+          <h2 class="gallery-item-title">Ohne Titel</h2>
+          <p class="gallery-item-year">2006</p>
+          <p class="gallery-item-medium">Acryl auf Plexiglas</p>
+          <p class="gallery-item-dims">65 × 70 cm</p>
+          <button class="btn-inquiry" onclick="location.href='kontakt.html'">Anfrage</button>
+        </div>
+      </article>
+
+      <!-- Work 2 -->
+      <article class="gallery-item">
+        <div class="gallery-item-image">
+          <img src="https://picsum.photos/seed/sg102/800/960" alt="Drop" loading="lazy" />
+        </div>
+        <div class="gallery-item-details">
+          <h2 class="gallery-item-title">Drop</h2>
+          <p class="gallery-item-year">2015</p>
+          <p class="gallery-item-medium">Acryl und Lack auf Leinwand, Acryl auf Transparentpapier</p>
+          <p class="gallery-item-dims">10 × 12 cm</p>
+          <button class="btn-inquiry" onclick="location.href='kontakt.html'">Anfrage</button>
+        </div>
+      </article>
+
+      <!-- Work 3 -->
+      <article class="gallery-item">
+        <div class="gallery-item-image">
+          <img src="https://picsum.photos/seed/sg103/800/960" alt="Rauminstallation (Rotduktus)" loading="lazy" />
+        </div>
+        <div class="gallery-item-details">
+          <h2 class="gallery-item-title">Rauminstallation (Rotduktus)</h2>
+          <p class="gallery-item-year">2008</p>
+          <p class="gallery-item-medium">Acryl auf Baufolie</p>
+          <p class="gallery-item-dims">Raumabhängig, variabel</p>
+          <button class="btn-inquiry" onclick="location.href='kontakt.html'">Anfrage</button>
+        </div>
+      </article>
+
+      <!-- Work 4 -->
+      <article class="gallery-item">
+        <div class="gallery-item-image">
+          <img src="https://picsum.photos/seed/sg104/800/960" alt="Hinterglasarbeit — Schwarz/Violett" loading="lazy" />
+        </div>
+        <div class="gallery-item-details">
+          <h2 class="gallery-item-title">Hinterglasarbeit — Schwarz/Violett</h2>
+          <p class="gallery-item-year">2002</p>
+          <p class="gallery-item-medium">Schuhcreme und Acryl auf Glas</p>
+          <p class="gallery-item-dims">ca. 80 × 60 cm</p>
+          <button class="btn-inquiry" onclick="location.href='kontakt.html'">Anfrage</button>
+        </div>
+      </article>
+
+      <!-- Work 5 -->
+      <article class="gallery-item">
+        <div class="gallery-item-image">
+          <img src="https://picsum.photos/seed/sg105/800/960" alt="Hinterglasarbeit — Schwarz/Bordeaux" loading="lazy" />
+        </div>
+        <div class="gallery-item-details">
+          <h2 class="gallery-item-title">Hinterglasarbeit — Schwarz/Bordeaux</h2>
+          <p class="gallery-item-year">2002</p>
+          <p class="gallery-item-medium">Schuhcreme und Acryl auf Glas</p>
+          <p class="gallery-item-dims">ca. 80 × 60 cm</p>
+          <button class="btn-inquiry" onclick="location.href='kontakt.html'">Anfrage</button>
+        </div>
+      </article>
+
+      <!-- Work 6 -->
+      <article class="gallery-item">
+        <div class="gallery-item-image">
+          <img src="https://picsum.photos/seed/sg106/800/960" alt="Folie (Blau)" loading="lazy" />
+        </div>
+        <div class="gallery-item-details">
+          <h2 class="gallery-item-title">Folie (Blau)</h2>
+          <p class="gallery-item-year">2010</p>
+          <p class="gallery-item-medium">Schuhcreme und Acryl auf Transparentfolie</p>
+          <p class="gallery-item-dims">120 × 90 cm</p>
+          <button class="btn-inquiry" onclick="location.href='kontakt.html'">Anfrage</button>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <span class="footer-name">Stefan Sulzberger</span>
+    <span class="footer-copy">&copy; 2026</span>
+  </footer>
+
+  <script>
+    const nav = document.getElementById('siteNav');
+    const toggle = document.getElementById('navToggle');
+    const links = document.getElementById('navLinks');
+
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('open');
+    });
+
+    links.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => links.classList.remove('open'));
+    });
+  </script>
+</body>
+</html>

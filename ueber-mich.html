@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Über mich — Stefan Sulzberger</title>
+  <meta name="description" content="Biografie von Stefan Sulzberger — Schweizer Künstler für abstrakte Malerei und Skulptur." />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* ─── About Page Specific ─── */
+    .about-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      padding: 0 56px 100px;
+    }
+
+    .about-photo-col {
+      padding-right: 72px;
+      padding-top: 80px;
+    }
+
+    .about-photo {
+      position: relative;
+      overflow: hidden;
+      background: var(--bg-subtle, #f7f6f4);
+    }
+
+    .about-photo::before {
+      content: '';
+      display: block;
+      padding-top: 130%;
+    }
+
+    .about-photo img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-photo-caption {
+      margin-top: 16px;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      color: var(--warm-gray, #8c8882);
+    }
+
+    .about-text-col {
+      padding-left: 72px;
+      padding-top: 80px;
+      border-left: 1px solid var(--border, #e4e2de);
+    }
+
+    .about-section-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--warm-gray, #8c8882);
+      margin-bottom: 36px;
+    }
+
+    .about-bio p {
+      font-size: 0.95rem;
+      line-height: 1.9;
+      color: var(--muted, #767676);
+      margin-bottom: 24px;
+    }
+
+    .about-bio p:last-child {
+      margin-bottom: 0;
+    }
+
+    .about-divider {
+      width: 40px;
+      height: 1px;
+      background: var(--border, #e4e2de);
+      margin: 56px 0;
+    }
+
+    .exhibitions-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 400;
+      font-size: 1.4rem;
+      color: var(--near-black, #111111);
+      margin-bottom: 36px;
+    }
+
+    .exhibition-list {
+      list-style: none;
+    }
+
+    .exhibition-item {
+      display: grid;
+      grid-template-columns: 52px 1fr;
+      gap: 20px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--border, #e4e2de);
+    }
+
+    .exhibition-item:first-child {
+      border-top: 1px solid var(--border, #e4e2de);
+    }
+
+    .exhibition-year {
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      color: var(--warm-gray, #8c8882);
+      padding-top: 3px;
+    }
+
+    .exhibition-info {
+      font-size: 0.88rem;
+      line-height: 1.6;
+      color: var(--text, #2a2a2a);
+    }
+
+    .exhibition-venue {
+      color: var(--muted, #767676);
+      font-size: 0.8rem;
+      margin-top: 3px;
+    }
+
+    .exhibition-type {
+      display: inline-block;
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--warm-gray, #8c8882);
+      border: 1px solid var(--border, #e4e2de);
+      padding: 2px 8px;
+      margin-top: 6px;
+    }
+
+    .about-cta {
+      margin-top: 64px;
+      padding-top: 48px;
+      border-top: 1px solid var(--border, #e4e2de);
+    }
+
+    .about-cta-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: 1.3rem;
+      color: var(--near-black, #111111);
+      margin-bottom: 24px;
+      line-height: 1.4;
+    }
+
+    @media (max-width: 1024px) {
+      .about-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .about-photo-col {
+        padding-right: 0;
+        padding-top: 60px;
+        max-width: 480px;
+      }
+
+      .about-text-col {
+        padding-left: 0;
+        padding-top: 60px;
+        border-left: none;
+        border-top: 1px solid var(--border, #e4e2de);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .about-layout {
+        padding-left: 28px;
+        padding-right: 28px;
+        padding-bottom: 72px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="site-nav scrolled" id="siteNav">
+    <a href="index.html" class="nav-logo">Startseite</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="ueber-mich.html" class="active">Über mich</a></li>
+      <li><a href="galerie.html">Galerie</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <!-- Page Hero -->
+  <header class="gallery-hero">
+    <h1 class="gallery-hero-title">Über mich</h1>
+    <p class="gallery-hero-sub">Biografie &nbsp;&middot;&nbsp; Ausstellungen</p>
+  </header>
+
+  <!-- Main Content -->
+  <main class="about-layout">
+
+    <!-- Photo Column -->
+    <div class="about-photo-col">
+      <div class="about-photo">
+        <img
+          src="https://picsum.photos/seed/artist-portrait/800/1040"
+          alt="Stefan Sulzberger im Atelier"
+          loading="lazy"
+        />
+      </div>
+      <p class="about-photo-caption">Stefan Sulzberger, Atelier Schaffhausen</p>
+    </div>
+
+    <!-- Text Column -->
+    <div class="about-text-col">
+      <p class="about-section-label">Biografie</p>
+
+      <div class="about-bio">
+        <p>
+          Stefan Sulzberger, geboren 1969 in Schaffhausen, entwickelt seit den
+          neunziger Jahren eine unverwechselbare künstlerische Praxis. Im Zentrum
+          steht ein eigenwilliges Verfahren: Sulzberger trägt Schuhcreme auf die
+          Rückseite von Transparentfolie oder Plexiglas auf und übermalt sie
+          anschliessend mit Acrylfarbe — ein Prozess, der klassische Tafelbilder
+          ebenso ermöglicht wie mehrschichtige Rauminstallationen. 2002 wurde er
+          mit dem Manor Kunstpreis des Kantons Schaffhausen ausgezeichnet.
+        </p>
+        <p>
+          Für raumgebundene Bildinstallationen hat Sulzberger rote Farbe mit einem
+          an eine Bohrmaschine montierten Pinsel auf Baufolie aufgetragen, wodurch
+          ein abstraktes Bildmuster entsteht, das von der Wand in den Boden
+          überzufließen scheint. Der maschinelle Duktus ruft einen Eindruck von
+          industriell gefertigten Röhren oder ornamentalen Strukturen hervor.
+        </p>
+        <p>
+          Sulzberger lebt und arbeitet in Schaffhausen. Werke von ihm befinden sich
+          in der Sammlung des Kunstvereins Schaffhausen sowie in der Imago Mundi
+          Collection, Treviso (Italien). Er war in Galerien in der Schweiz und
+          international vertreten.
+        </p>
+      </div>
+
+      <div class="about-divider"></div>
+
+      <h2 class="exhibitions-title">Ausstellungen</h2>
+
+      <ul class="exhibition-list">
+
+        <li class="exhibition-item">
+          <span class="exhibition-year">2018</span>
+          <div class="exhibition-info">
+            <div>ERNTE 18</div>
+            <div class="exhibition-venue">Museum zu Allerheiligen, Schaffhausen</div>
+            <span class="exhibition-type">Gruppenausstellung</span>
+          </div>
+        </li>
+
+        <li class="exhibition-item">
+          <span class="exhibition-year">2015</span>
+          <div class="exhibition-info">
+            <div>Drop — Imago Mundi Collection / Helvetia</div>
+            <div class="exhibition-venue">Imago Mundi Collection, Treviso, Italien</div>
+            <span class="exhibition-type">Gruppenausstellung</span>
+          </div>
+        </li>
+
+        <li class="exhibition-item">
+          <span class="exhibition-year">o. J.</span>
+          <div class="exhibition-info">
+            <div>Kunst/voll Schaffhausen</div>
+            <div class="exhibition-venue">Galerie Mera, Schaffhausen</div>
+            <span class="exhibition-type">Gruppenausstellung</span>
+          </div>
+        </li>
+
+        <li class="exhibition-item">
+          <span class="exhibition-year">2007</span>
+          <div class="exhibition-info">
+            <div>Ankauf «Ohne Titel» (Acryl auf Plexiglas, 65 × 70 cm)</div>
+            <div class="exhibition-venue">Kunstverein Schaffhausen</div>
+            <span class="exhibition-type">Sammlung</span>
+          </div>
+        </li>
+
+        <li class="exhibition-item">
+          <span class="exhibition-year">2006</span>
+          <div class="exhibition-info">
+            <div>Einzelausstellung</div>
+            <div class="exhibition-venue">Chelsea Galerie, Zürich</div>
+            <span class="exhibition-type">Einzelausstellung</span>
+          </div>
+        </li>
+
+        <li class="exhibition-item">
+          <span class="exhibition-year">2002</span>
+          <div class="exhibition-info">
+            <div>Manor Kunstpreis Kanton Schaffhausen</div>
+            <div class="exhibition-venue">Kanton Schaffhausen</div>
+            <span class="exhibition-type">Auszeichnung</span>
+          </div>
+        </li>
+
+        <li class="exhibition-item">
+          <span class="exhibition-year">o. J.</span>
+          <div class="exhibition-info">
+            <div>Erste Ausstellung in Zürich — Hinterglas-Malerei</div>
+            <div class="exhibition-venue">Galerie Staub, Zürich</div>
+            <span class="exhibition-type">Einzelausstellung</span>
+          </div>
+        </li>
+
+      </ul>
+
+      <!-- CTA to Gallery -->
+      <div class="about-cta">
+        <p class="about-cta-text">Werke von Stefan Sulzberger ansehen.</p>
+        <a href="galerie.html" class="link-arrow">Zur Galerie</a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <span class="footer-name">Stefan Sulzberger</span>
+    <span class="footer-copy">&copy; 2026</span>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('navToggle');
+    const links = document.getElementById('navLinks');
+
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('open');
+    });
+
+    links.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => links.classList.remove('open'));
+    });
+  </script>
+</body>
+</html>
